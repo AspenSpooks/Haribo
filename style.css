@@ -1,0 +1,219 @@
+body{
+    margin:0px;
+    padding:0px;
+    background-color:#fffaf0;
+}
+.glava{
+    height:100px;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color: #f0eded;
+}
+.logo{
+    margin-left:60px;
+}
+.meni{
+    margin-right:50px;
+    gap:40px;
+    display:flex;
+    font-size:17px;
+    font-weight:600;
+    font-family: 'Poppins', sans-serif;
+}
+.logo .logo-napis{
+    color:rgb(194, 20, 20);
+    font-size:45px;
+    font-family: 'Lilita One', cursive;
+    -webkit-text-stroke: 1px white;
+}
+
+.produkti_vsebina_zgoraj{
+    height:300px;
+    width:100%;
+    background-color: rgb(255, 251, 6);
+    margin-top:0px;
+    display:flex;
+    justify-content:space-between;
+}
+.produkti_napis{
+    font-size:60px;
+    font-weight:700;
+    color:rgb(194, 20, 20);
+    padding-left:60px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.2;
+}
+.produkti_opis{
+    font-size:11px;
+    font-weight:600;
+    color:rgb(50, 49, 49);
+    padding:30px 30px 20px 60px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.produkti_vsebina_zgoraj .zgoraj_vsebina_slika img{
+    width:600px;
+    height:100%;
+    padding-right:60px;
+}
+.produkti_stolpca{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    padding-left:60px;
+    padding-right:60px;
+}
+
+.produkti_filtri{
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 16px;
+    padding: 8px 22px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .06);
+    box-sizing: border-box;
+    width: 260px;
+}
+
+.produkti_filtri .produkti_skupina_filtrov{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    padding-left:10px;
+}
+.produkti_skupina_filtrov h3{
+    font-size:18px;
+    font-weight:600;
+    font-family: 'Poppins', sans-serif;
+}
+input[type="checkbox"] {
+  accent-color: #c01818;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+.produkti_cena input {
+    width: 100%;
+    accent-color: #ffcc00;
+}
+
+.produkti_cena_meje {
+    display: flex;
+    justify-content: space-between;
+}
+.produkti_izdelki {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.produkti_izdelki .produkti_vrstica_izdelkov {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.produkti_izdelki .produkti_izdelek_okvircek {
+    border: 1px solid #f0e6d8;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #ffffff; 
+}
+.produkti_izdelki .produkti_izdelek_okvircek img{
+    width: 70%;
+    height: 70%;
+    padding-bottom: 10px;
+}
+.produkti_izdelek_napis{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-family: 'Poppins', sans-serif;
+}
+.produkti_izdelek_cena{
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    font-family: 'Poppins', sans-serif;
+}
+.produkti_izdelek_gumb{
+    padding: 10px 20px;
+    background-color: rgb(194, 20, 20);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input[type='range'] {
+    accent-color:#ba1010
+}
+.produkti_prva_vrstica{
+    display:flex;
+    justify-content:space-between;
+}
+.produkti_prva_vrstica input[type=text] {
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 8px;
+  margin-right: 16px;
+  font-size: 17px;
+  background-color: #e3e3e3;
+  width: 250px;
+  height: 30px;
+}
+
+.produkti_prva_vrstica i {
+  color: #ba1010;
+  font-size: 24px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+.produkti_nalozi_izdelke {
+    padding: 10px 20px;
+    background-color: rgb(194, 20, 20);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+.gumb_nalozi_vec {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.noga{
+    height:200px;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color: #e50d0d;
+    margin-top:40px;
+    color:white;
+}
+.noga_desni_del{
+    margin-right:100px;
+    gap:40px;
+    display:flex;
+    font-size:12px;
+    font-weight:400;
+    font-family: 'Poppins', sans-serif;
+}
+.noga_levi_del{
+    margin-left:80px;
+    gap:40px;
+    font-size:12px;
+    font-family: 'Poppins', sans-serif;
+}
+.noga_levi_del .noga_napis{
+    font-family: 'Lilita One', cursive;
+    -webkit-text-stroke: 1px white;
+    font-size:5em;
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HARIBO</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <div class="glava">
+        <div class="logo">
+            <p class="logo-napis">HARIBO</p>
+        </div>
+        <div class="meni">
+            <span>Naša zgodba</span>
+            <span>Produkti</span>
+            <span>Sezonska ponudba</span>
+        </div>
+    </div>
+</header>
+
+<div class="produkti_vsebina_zgoraj">
+    <div class="zgoraj_vsebina_besedilo">
+        <div class="produkti_opis">MAJHNI BONBONI VELIKO VESELJE</div>
+        <div class="produkti_napis">Odpri vrečko. <br>
+        Deli veselje. </div>
+        <div class="produkti_opis">Tvoji najljubši okusi z male in velike.<br>
+        Odkrij pisani svet bonbonov HARIBO</div>
+    </div> 
+    <div class="zgoraj_vsebina_slika">
+        <img src="slike/haribo_zgoraj_vsebina.png" alt="haribo_slika">
+    </div> 
+</div>
+
+<div class="produkti_trgovina">
+    <div class="produkti_stolpca">
+        <div class="produkti_filtri">
+            <div class="produkti_skupina_filtrov">
+                <h3>Kategorija</h3>
+                <label><input type="checkbox" name="kategorija" value="bonboni"> Gumi</label>
+                <label><input type="checkbox" name="kategorija" value="gumi"> Pene</label>
+                <label><input type="checkbox" name="kategorija" value="čokolada"> Žvečljivi</label>
+            </div>
+            <div class="produkti_skupina_filtrov">  
+                <h3>Cena</h3>
+                <input type="range" min="0" max="20" value="10">
+
+                <div class="produkti_cena_meje">
+                    <span>0 €</span>
+                    <span>20 €</span>
+                </div>
+            </div>
+            <div class="produkti_skupina_filtrov">
+                <h3>Okusi</h3>
+                <label><input type="checkbox" name="okus" value="sadni"> Sadni</label>
+                <label><input type="checkbox" name="okus" value="kisli"> Kisli</label>
+                <label><input type="checkbox" name="okus" value="kola"> Kola</label>
+            </div>
+            <div class="produkti_skupina_filtrov">
+                <h3>Lastnosti</h3>
+                <label><input type="checkbox" name="lastnosti" value="bezmlečni"> Bezmlečni</label>
+                <label><input type="checkbox" name="lastnosti" value="veganski"> Veganski</label>
+                <label><input type="checkbox" name="lastnosti" value="akcija"> Akcija</label>
+            </div>
+        </div>
+        <div class="produkti_izdelki">
+            <div class="produkti_prva_vrstica">
+                <h3 style="font-family: 'Poppins', sans-serif;">Najdi svoj sladki favorit</h3>
+                <div>
+                    <input type="text" placeholder="Išči..">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+             
+            </div>
+            <div class="produkti_vrstica_izdelkov">
+                <div class="produkti_izdelek_okvircek">
+                    <img src="slike/Goldbears.png" alt="izdelek1">
+                    <div class="produkti_izdelek_napis">HARIBO Goldbären</div>
+                    <div class="produkti_izdelek_cena">1,99 €</div>
+                    <button class="produkti_izdelek_gumb">Dodaj v košarico</button>
+                </div>
+                <div class="produkti_izdelek_okvircek">
+                    <img src="slike/Happy_Cherries.png" alt="izdelek1">
+                    <div class="produkti_izdelek_napis">Happy Cherries</div>
+                    <div class="produkti_izdelek_cena">1,99 €</div>
+                    <button class="produkti_izdelek_gumb">Dodaj v košarico</button>
+                </div>
+                  <div class="produkti_izdelek_okvircek">
+                    <img src="slike/Happy_Cola.png" alt="izdelek1">
+                    <div class="produkti_izdelek_napis">Happy Cola</div>
+                    <div class="produkti_izdelek_cena">2,39 €</div>
+                    <button class="produkti_izdelek_gumb">Dodaj v košarico</button>
+                </div>
+            </div>
+            <div class="produkti_vrstica_izdelkov">
+                <div class="produkti_izdelek_okvircek">
+                    <img src="slike/Apfelringe.png" alt="izdelek1">
+                    <div class="produkti_izdelek_napis">Apfelringe</div>
+                    <div class="produkti_izdelek_cena">1,99 €</div>
+                    <button class="produkti_izdelek_gumb">Dodaj v košarico</button>
+                </div>
+                <div class="produkti_izdelek_okvircek">
+                    <img src="slike/Crazy_Crunchies.png" alt="izdelek1">
+                    <div class="produkti_izdelek_napis">Crazy Crunchies</div>
+                    <div class="produkti_izdelek_cena">2,19 €</div>
+                    <button class="produkti_izdelek_gumb">Dodaj v košarico</button>
+                </div>
+                  <div class="produkti_izdelek_okvircek">
+                    <img src="slike/Soft_Barchen.png" alt="izdelek1">
+                    <div class="produkti_izdelek_napis">Soft Bärchen</div>
+                    <div class="produkti_izdelek_cena">1,99 €</div>
+                    <button class="produkti_izdelek_gumb">Dodaj v košarico</button>
+                </div>
+            </div>
+            
+            <div class="gumb_nalozi_vec">
+                <button class="produkti_nalozi_izdelke">Naloži več izdelkov</button>
+            </div>
+               
+        </div>
+    </div> 
+</div>
+
+<footer>
+    <div class="noga">
+        <div class="noga_levi_del">
+            <div class="noga_napis">HARIBO</div>
+            <div class="noga_opis">Otroci in odrasli ga naravnost obožujejo. <br> Veseli svet HARIBO.</div>
+        </div>
+        <div class="noga_desni_del">
+            <div class="noga_stolpec">
+                <h5>Razišči</h5>
+                <p>Naša zgodba</p>
+                <p>Naši izdelki</p>
+                <p>Sezonska ponudba</p>
+            </div>
+             <div class="noga_stolpec">
+                <h5>Pogovarjajmo se</h5>
+                <p>Kontaktiraj nas</p>
+                <p>Pogosta vprašanja</p>
+            </div>
+             <div class="noga_stolpec">
+                <h5>Najdete nas</h5>
+                <p>Facebook &#8599;</p>
+                <p>Instagram &#8599;</p>
+                <p>YouTube &#8599;</p>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>   
+</html>
