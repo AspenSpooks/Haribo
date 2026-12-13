@@ -70,10 +70,13 @@ body{
     background: #fff;
     border: 1px solid #eee;
     border-radius: 16px;
-    padding: 8px 22px;
+    padding: 8px 22px 22px 22px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, .06);
     box-sizing: border-box;
     width: 260px;
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
 }
 
 .produkti_filtri .produkti_skupina_filtrov{
@@ -86,6 +89,14 @@ body{
     font-size:18px;
     font-weight:600;
     font-family: 'Poppins', sans-serif;
+}
+.produkti_skupina_filtrov label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family: 'Poppins', sans-serif;
+    font-size:15px;
+    cursor:pointer;
 }
 input[type="checkbox"] {
   accent-color: #c01818;
@@ -101,6 +112,8 @@ input[type="checkbox"] {
 .produkti_cena_meje {
     display: flex;
     justify-content: space-between;
+    font-family: 'Poppins', sans-serif;
+    font-size:14px;
 }
 .produkti_izdelki {
     width: 80%;
@@ -123,9 +136,14 @@ input[type="checkbox"] {
     border-radius: 10px;
     background-color: #ffffff; 
 }
+.produkti_izdelki .produkti_izdelek_okvircek:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .12);
+}
 .produkti_izdelki .produkti_izdelek_okvircek img{
     width: 70%;
     height: 70%;
+    object-fit: contain;
     padding-bottom: 10px;
 }
 .produkti_izdelek_napis{
@@ -141,12 +159,16 @@ input[type="checkbox"] {
     font-family: 'Poppins', sans-serif;
 }
 .produkti_izdelek_gumb{
-    padding: 10px 20px;
+  padding: 10px 20px;
     background-color: rgb(194, 20, 20);
     color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    margin-top: auto;
+    transition: background .2s, transform .1s;
 }
 input[type='range'] {
     accent-color:#ba1010
@@ -154,6 +176,7 @@ input[type='range'] {
 .produkti_prva_vrstica{
     display:flex;
     justify-content:space-between;
+    align-items:center;
 }
 .produkti_prva_vrstica input[type=text] {
   padding: 6px;
@@ -174,12 +197,14 @@ input[type='range'] {
   cursor: pointer;
 }
 .produkti_nalozi_izdelke {
-    padding: 10px 20px;
+    padding: 15px 25px;
     background-color: rgb(194, 20, 20);
     color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
     
 }
 .gumb_nalozi_vec {
