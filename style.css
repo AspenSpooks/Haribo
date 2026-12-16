@@ -243,7 +243,9 @@ input[type='range'] {
     font-size:5em;
 }
 
-/* povezave v meniju (meni je zdaj sestavljen iz <a>) */
+/* ===== STRAN NAŠA ZGODBA (in skupni stili) ===== */
+
+/* povezave v meniju */
 .meni a {
     text-decoration: none;
     color: #000;
@@ -253,78 +255,7 @@ input[type='range'] {
     color: rgb(194, 20, 20);
 }
 
-/* stolpci v nogi (uporablja jih tudi stran Produkti) */
-.noga_stolpec h5 {
-    margin: 0 0 8px 0;
-    font-size: 13px;
-}
-.noga_stolpec p {
-    margin: 4px 0;
-}
-.noga_stolpec a {
-    color: white;
-    text-decoration: none;
-}
-.noga_opis {
-    margin-top: 10px;
-}
-
-/* rumeni uvod */
-.zgodba_uvod {
-    background-color: rgb(255, 251, 6);
-    display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    padding: 30px 60px;
-    gap: 40px;
-}
-.zgodba_uvod_besedilo {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    font-family: 'Poppins', sans-serif;
-}
-.zgodba_naslov {
-    font-family: 'DM Serif Display', serif;
-    font-size: 44px;
-    color: rgb(220, 20, 40);
-    margin-bottom: 15px;
-}
-.zgodba_uvod_opis {
-    font-size: 15px;
-    line-height: 1.5;
-    color: #111;
-    max-width: 640px;
-}
-.zgodba_leto {
-    margin-top: auto;
-    align-self: flex-start;
-    background-color: rgb(220, 20, 40);
-    color: white;
-    font-size: 36px;
-    padding: 8px 40px;
-    border-radius: 40px;
-}
-.zgodba_uvod_slika img {
-    width: 170px;
-    height: 100%;
-    max-height: 250px;
-    object-fit: cover;
-    object-position: 78% center; /* pokaže napis Haribo in otroke z desne strani slike */
-    border-radius: 4px;
-}
-
-/* povezave v meniju (meni je zdaj sestavljen iz <a>) */
-.meni a {
-    text-decoration: none;
-    color: #000;
-}
-.meni a:hover,
-.meni a.aktivna {
-    color: rgb(194, 20, 20);
-}
-
-/* stolpci v nogi (uporablja jih tudi stran Produkti) */
+/* stolpci v nogi */
 .noga_stolpec h5 {
     margin: 0 0 8px 0;
     font-size: 13px;
