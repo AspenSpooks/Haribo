@@ -1,7 +1,7 @@
 **Iskanje izdelka**
-
-| Naslov | Iskanje izdelka |
+| | |
 |---|---|
+| **Naslov in avtor** | Iskanje izdelka Daria Tomashchuk |
 | **ID** | 2 |
 | **Namen** | Preveriti pravilnost delovanja funkcionalnosti iskanja izdelka po imenu |
 | **Predpogoj** | Obiskovalec se nahaja na podstrani Produkti |
